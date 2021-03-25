@@ -10,3 +10,20 @@ NodeMCU with Pressure sensor can detect the milk packet and trigger alert via Gm
 Google Calendar shall help in knowing how many days milk bag got deliver so exact amount of money can be given to Delivery person.
 
 
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/ListOfMaterial.jpg">
+
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/Cost.jpg">
+
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/Breadboard.jpg">
+
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/HardwareInsideContainer.jpg">
+
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/CompletePackage.jpg">
+
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/Interfaces.jpg">
+
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/Calendar_Event.jpg">
+
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/Gmail_Alert.jpg">
+
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/CompletePackage.jpg">
