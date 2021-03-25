@@ -1,10 +1,12 @@
 Old Way of tracking milk deliveries - 
 
-<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/20210318_202547_mfnr.jpg" width="10"/>
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/bag.jpg">
+
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/Kalnirnay.jpg">
 
 The idea of the project is to track and log the delivery of Milk bags.
 
-NodeMCU with Pressure sensor can detect the milk packet and trigger alert via gmail. It also add event in Google Calendar.
+NodeMCU with Pressure sensor can detect the milk packet and trigger alert via Gmail. It also add event in Google Calendar.
 Google Calendar shall help in knowing how many days milk bag got deliver so exact amount of money can be given to Delivery person.
 
 
