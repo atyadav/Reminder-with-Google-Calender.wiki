@@ -26,4 +26,4 @@ Google Calendar shall help in knowing how many days milk bag got deliver so exac
 
 <img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/Gmail_Alert.jpg">
 
-<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/CompletePackage.jpg">
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/Container.jpg">
