@@ -1,6 +1,6 @@
 Old Way of tracking milk deliveries - 
 
-<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/20210318_202547_mfnr.jpg" width="50" height="50">
+<img src="https://github.com/atyadav/Reminder-with-Google-Calender/blob/master/20210318_202547_mfnr.jpg" width="10" height="10">
 
 The idea of the project is to track and log the delivery of Milk bags.
 
